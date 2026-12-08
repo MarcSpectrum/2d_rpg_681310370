@@ -2249,7 +2249,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &525995392
 Transform:
   m_ObjectHideFlags: 0
@@ -8481,7 +8481,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &981647411
 Transform:
   m_ObjectHideFlags: 0
@@ -12223,7 +12223,7 @@ PrefabInstance:
       objectReference: {fileID: 21300000, guid: ac1b134abac16df4e8cbb927369f7b17, type: 3}
     - target: {fileID: 2773901643855962083, guid: 1322b2a873d28e942a14137de937aa1e, type: 3}
       propertyPath: m_Enabled
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6576231428069970043, guid: 1322b2a873d28e942a14137de937aa1e, type: 3}
       propertyPath: m_LocalPosition.x
