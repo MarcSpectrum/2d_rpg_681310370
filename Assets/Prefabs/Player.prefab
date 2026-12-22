@@ -121,6 +121,8 @@ MonoBehaviour:
     m_Priority: 0
   moveValue: {x: 0, y: 0}
   moveSpeed: 5
+  anim: {fileID: 0}
+  canMove: 1
 --- !u!58 &8690463275322982324
 CircleCollider2D:
   m_ObjectHideFlags: 0
